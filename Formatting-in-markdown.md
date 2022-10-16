@@ -6,9 +6,9 @@ A good way to do this is to use an online editor like https://markdownliveprevie
 
 1. open up an editor in a web browser - it should open with an example document
 2. if you're not familiar with markdown just look through the example to see how the structure and formatting is encoded. For example:
-   - Word/GDoc title headings (H1 - H4) are represented by starting title lines with hash symbols (`#` - `####`)
-   - emphasis is encoded with ** **bold** ** and _ _itallic_ _ (underlining isn't supported as by web convention it denotes links)
-   - excerpts or quotations can be put into _blockquotes_ by prefixing the relevant lines with `>` e.g. `> bla bla..`
+   - MSWord/GDoc title headings (H1 - H4) are represented by starting title lines with hash symbols (`#` - `####`)
+   - emphasis like bold and itallic is encoded e.g. ** **bold** ** and _ _itallic_ _ (underlining isn't supported as by web convention it denotes links)
+   - see examples for excerpts/block quotations, links, numbered/bulleted (ordered/unordered) lists, embedded images, etc.
 3. copy-paste the article text into the editor
 4. work through the article text adding the appropriate markdown syntax until the preview looks like it should
 5. when you're done, the markdown-encoded version on the left is what we need for the website so copy this to a text editor (eg. Notepad or similar) and save with a valid filename (see [Upload the article markdown file to Github](Upload-the-article-markdown-file-to-Github) page for guidance on how to name files as this is critical).
