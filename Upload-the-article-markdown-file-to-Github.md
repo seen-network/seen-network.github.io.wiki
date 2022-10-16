@@ -12,7 +12,5 @@ The starting point for these workflows is a correctly formatted markdown documen
 
 Pages like https://seen-network.uk/about/ are not blog posts but static pages (they will not appear in our RSS feed). These are intended for pages that might develop over time, whereas ethical practice for blog posts is to only edit exceptionally and to add editorial notes when you do.
 
-1. create the page file using one of the following options:
-    1. create a new file in the repository's root directory with a name to reflect the webpage's URL e.g. `guidance.md` will be available at `https://seen-network.u/guidance/`. This is the prefered method.
-    2. create a new folder in the repository's root directory with a name to reflect the webpage's URL (e.g. `/guidance/`) and within it create a file called `index.md`. You could do this if you wish to add e.g. images that are specific to the page and unlikely to be used in other pages.
+1. create the new markdown file for the page in the repository's root directory with a name to reflect the webpage's URL e.g. `guidance.md` will be available at `https://seen-network.u/guidance/`. Replace any spaces with hyphens `-`
 2. paste the finalised markdown-formatted content for the page and commit it to the codebase. The site will rebuild itself.
