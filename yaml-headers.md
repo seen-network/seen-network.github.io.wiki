@@ -29,9 +29,9 @@ logo: 'assets/images/seen-logo-light.png'
 **tags**
 
 Adding tags helps users to filter posts to particular themes, subjects, or entities (people, organisations, etc). Notes:
-- single tags don't need quoting (e.g. `tags: justice`)
-- multiple tags should be quoted (e.g. `tags: 'justice crime'`)
-- multiple-word tags should replace spaces with hyphens (e.g. `tags: 'justice capital-punishment'`)
+- single tag - `tags: justice`
+- multiple tags - `tags: 'justice crime'`
+- multiple-word tags (use hyphens) - `tags: 'justice capital-punishment'`
 - tagged posts are listed eg. https://seen-network.uk/tag/capital-punishment/
 
 **cover**
