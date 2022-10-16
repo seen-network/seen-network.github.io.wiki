@@ -1,4 +1,4 @@
-## Authoring a new post
+## Formatting in markdown
 
 Once the editorial process is complete - SG or editors have agreed the text - you'll presumably have it in MS Word or a Google Docs document. For the website this needs to be converted into 'markdown' - which is a pure text document that encodes all the structure and formatting in the text.
 
