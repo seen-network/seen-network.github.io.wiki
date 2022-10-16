@@ -10,7 +10,7 @@ The starting point for these workflows is a correctly formatted markdown documen
 
 #### Static pages
 
-Pages like https://seen-network.uk/about/ are not blog posts but static pages (they will not appear in our RSS feed). These are intended for pages that might develop over time, whereas ethical practice for blog posts is to only edit exceptionally and to add editorial notes when you do.
+Pages like `https://seen-network.uk/about/` are not blog posts but static pages (they will not appear in our RSS feed). These are intended for pages that might develop over time, whereas ethical practice for blog posts is to only edit exceptionally and to add editorial notes when you do.
 
-1. create the new markdown file for the page in the repository's root directory with a name to reflect the webpage's URL e.g. `guidance.md` will be available at `https://seen-network.u/guidance/`. Replace any spaces with hyphens `-`
+1. create the new markdown file for the page in the repository's root directory with a name to reflect the webpage's URL e.g. `guidance.md` will be available at `https://seen-network.uk/guidance/`. Replace any spaces with hyphens `-`
 2. paste the finalised markdown-formatted content for the page and commit it to the codebase. The site will rebuild itself.
