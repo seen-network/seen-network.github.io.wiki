@@ -10,7 +10,7 @@ The starting point for these workflows is a correctly formatted markdown documen
 
 #### Static pages
 
-Pages like https://seen-network.uk/about/ are not blog posts but static pages (they will not appear in our RSS feed). These are intended for pages that might develop over time, whereas ethical practice for blog posts is to only edit exceptionally and to add editorial notes where where you do.
+Pages like https://seen-network.uk/about/ are not blog posts but static pages (they will not appear in our RSS feed). These are intended for pages that might develop over time, whereas ethical practice for blog posts is to only edit exceptionally and to add editorial notes when you do.
 
 1. create the page file using one of the following options:
     1. create a new file in the repository's root directory with a name to reflect the webpage's URL e.g. `guidance.md` will be available at `https://seen-network.u/guidance/`. This is the prefered method.
