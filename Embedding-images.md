@@ -6,4 +6,4 @@ Images require special handling:
 4. drag and drop the image file from file manager or use the 'choose your files' dialogue box to upload
 5. use the following syntax to embed the image in the document:
 
-> `![accessible alt text for visually-impaired users](/image/2022-10-21-filename.jpg "mouse hover caption")`
+> `![accessible alt text for visually-impaired users](/image/filename.jpg "mouse hover caption")`
