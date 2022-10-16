@@ -12,6 +12,7 @@ A good way to do this is to use an online editor like https://markdownliveprevie
 3. copy-paste the article text into the editor
 4. work through the article text adding the appropriate markdown syntax until the preview looks like it should
 5. when you're done, the markdown-encoded version on the left is what we need for the website so copy this to a text editor (eg. Notepad or similar) and save with a valid filename (see [Upload the article markdown file to Github](Upload-the-article-markdown-file-to-Github) page for guidance on how to name files as this is critical).
+6. next you need to [add a YAML header](yaml-headers)
 
 
 
