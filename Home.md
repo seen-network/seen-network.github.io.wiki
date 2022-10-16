@@ -2,6 +2,7 @@
 
 ### Basic workflow
 
+1. draft the article and follow the SG's editorial process to agree the text
 1. [format the article in markdown](Formatting-in-markdown)
 2. [upload the file to Github](Upload-the-article-markdown-file-to-Github)
 3. [upload any embedded images to Github](../Formatting-in-markdown#embedding-images)
