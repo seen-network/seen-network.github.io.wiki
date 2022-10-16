@@ -6,7 +6,7 @@
 1. [reformat the article in markdown](Formatting-in-markdown)
 2. [add an appropriate YAML header](yaml-headers)
 2. [upload the file to Github](Upload-the-article-markdown-file-to-Github)
-3. [upload any embedded images to Github](../Formatting-in-markdown#embedding-images)
+3. [upload any embedded images to Github](Formatting-in-markdown)
 
 ### Automated site rebuild
 
