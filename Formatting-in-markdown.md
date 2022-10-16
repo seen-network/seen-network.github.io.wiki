@@ -13,15 +13,6 @@ A good way to do this is to use an online editor like https://markdownliveprevie
 4. work through the article text adding the appropriate markdown syntax until the preview looks like it should
 5. when you're done, the markdown-encoded version on the left is what we need for the website so copy this to a text editor (eg. Notepad or similar) and save with a valid filename (see [Upload the article markdown file to Github](Upload-the-article-markdown-file-to-Github) page for guidance on how to name files as this is critical).
 
-### Embedding images
 
-Images require special handling:
-1. navigate browser to the [`/assets/images/` folder](https://github.com/seen-network/seen-network.github.io/tree/main/assets/images)
-2. click `Add file` button and `Upload files`
-3. ensure your image file(s) have useful filenames. Good practice to prefix the filename with date e.g. `2022-10-21-filename.jpg` to help link it to its post.
-4. drag and drop the image file from file manager or use the 'choose your files' dialogue box to upload
-5. use the following syntax to embed the image in the document:
-
-> `![accessible alt text for visually-impaired users](/image/2022-10-21-filename.jpg "mouse hover caption")`
 
 
