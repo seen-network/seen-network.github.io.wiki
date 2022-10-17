@@ -34,6 +34,10 @@ Adding tags helps users to filter posts to particular themes, subjects, or entit
 - multiple-word tags (use hyphens) - `tags: 'justice capital-punishment'`
 - tagged posts are listed eg. https://seen-network.uk/tag/capital-punishment/
 
+**author**
+
+To add a new author and assign posts to them see [Adding a new author](Adding-a-new-author).
+
 **cover**
 
 This sets the header background image - e.g. `cover: 'assets/images/niceimage.jpg'`. You'll need to add a new banner image to the [`/assets/images` folder](https://github.com/seen-network/seen-network.github.io/tree/main/assets/images).
